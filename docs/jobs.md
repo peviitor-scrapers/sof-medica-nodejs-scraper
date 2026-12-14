@@ -7,14 +7,14 @@
 | CIF | 6719715 |
 | Brand | Sofmedica |
 | Status | activ |
-| Location | JUD. ILFOV, ORŞ. OTOPENI, CAL. BUCUREŞTILOR, NR.87-91 |
+| Location | Otopeni |
 | Website | [https://sofmedica.com](https://sofmedica.com) |
 | Careers | [https://apply.workable.com/sofmedica/](https://apply.workable.com/sofmedica/) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-14 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-13T20:31:18.260Z_
+_Generated: 2026-12-14T23:43:50.164Z_
 
 ### Capital Development Manager, Robotic Surgery
 
