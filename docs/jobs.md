@@ -10,11 +10,11 @@
 | Location | Otopeni |
 | Website | [https://sofmedica.com](https://sofmedica.com) |
 | Careers | [https://apply.workable.com/sofmedica/](https://apply.workable.com/sofmedica/) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-23T12:48:48.880Z_
+_Generated: 2026-12-24T12:54:14.364Z_
 
 ### Capital Development Manager, Robotic Surgery
 
