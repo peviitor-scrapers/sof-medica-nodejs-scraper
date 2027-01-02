@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. OTOPENI, CAL. BUCUREŞTILOR, NR.87-91 |
 | Website | [https://sofmedica.com](https://sofmedica.com) |
 | Careers | [https://apply.workable.com/sofmedica/](https://apply.workable.com/sofmedica/) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-02 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-31T13:35:55.985Z_
+_Generated: 2027-01-02T12:44:01.013Z_
 
 ### Capital Development Manager, Robotic Surgery
 
